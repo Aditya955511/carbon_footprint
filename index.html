@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CarbonEdu - Understand Your Environmental Impact</title>
+  <meta name="description" content="Learn what a carbon footprint is, how it affects our environment, and how simple daily choices can make a significant difference.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <i class="fa-solid fa-leaf text-gradient"></i>
+        <span>Carbon<span class="weight-light">Edu</span></span>
+      </div>
+      <nav class="nav-links">
+        <a href="#about">The Concept</a>
+        <a href="#contributors">Major Contributors</a>
+        <a href="#calculator">Quick Estimator</a>
+        <a href="#actions">Take Action</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="badge"><i class="fa-solid fa-graduation-cap"></i> Purely Educational</span>
+        <h1 class="text-gradient">Small Actions,<br>Global Impact</h1>
+        <p>A carbon footprint represents the total greenhouse gases emitted by our actions. Discover how simple, everyday shifts can help protect our environment and curb climate change.</p>
+        <div class="hero-actions">
+          <a href="#contributors" class="btn btn-primary">See Major Contributors <i class="fa-solid fa-arrow-down"></i></a>
+          <a href="#calculator" class="btn btn-secondary">Estimate Your Footprint</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="glass-card hero-stats-card">
+          <div class="stat-item">
+            <span class="stat-number text-gradient">1.5°C</span>
+            <span class="stat-label">Critical Warming Threshold</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number">420+ <span class="stat-unit">ppm</span></span>
+            <span class="stat-label">Atmospheric CO₂ Concentration</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- The Concept / About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>What is a Carbon Footprint?</h2>
+        <p class="section-subtitle">Understanding the science, boundaries, and global accounting metrics from climate research.</p>
+      </div>
+
+      <div class="grid-3">
+        <!-- Card 1 -->
+        <div class="glass-card info-card">
+          <div class="card-icon text-gradient"><i class="fa-solid fa-calculator"></i></div>
+          <h3>Global Warming Potential (GWP100)</h3>
+          <p>Strictly defined, a carbon footprint measures the total emissions of greenhouse gases—including carbon dioxide, methane (CH₄), and nitrous oxide (N₂O)—expressed as <strong>CO₂-equivalent (CO₂e)</strong>. This GWP100 index normalizes the heat-trapping strength of other gases relative to carbon dioxide over a 100-year timeline.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="glass-card info-card">
+          <div class="card-icon text-gradient"><i class="fa-solid fa-diagram-project"></i></div>
+          <h3>The Three Emission Scopes</h3>
+          <p>Under the Greenhouse Gas Protocol, organizational footprint accounting is structured into three boundaries:</p>
+          <ul class="scope-list">
+            <li><strong>Scope 1 (Direct):</strong> Emissions from sources owned or controlled directly on-site, such as burning fuel or driving company cars.</li>
+            <li><strong>Scope 2 (Indirect):</strong> Emissions from purchased electricity, steam, heating, and cooling consumed on-site.</li>
+            <li><strong>Scope 3 (Value Chain):</strong> All other indirect emissions across the entire supply chain (upstream and downstream).</li>
+          </ul>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="glass-card info-card">
+          <div class="card-icon text-gradient"><i class="fa-solid fa-globe"></i></div>
+          <h3>Carbon Leakage & Accounting</h3>
+          <p>Standard <em>territorial accounting</em> lists emissions only where they physically occur. However, many rich countries outsource heavy manufacturing to low-income regions, creating <strong>carbon leakage</strong>. <em>Consumption-based accounting</em> calculates a country's footprint by factoring in imported goods—showing a more comprehensive environmental impact.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Major Contributors & Charts -->
+  <section id="contributors" class="section bg-alt">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>The Major Contributors</h2>
+        <p class="section-subtitle">How different sectors of daily life contribute to global emissions.</p>
+      </div>
+
+      <div class="contributors-layout">
+        <!-- Interactive Chart Panel -->
+        <div class="glass-card chart-container-card">
+          <h3>Typical Household Emission Breakdown</h3>
+          <p class="card-desc">Click on categories below or hover over the chart sectors to understand their details.</p>
+          <div class="chart-wrapper">
+            <canvas id="emissionContributorsChart"></canvas>
+          </div>
+          <div class="chart-legend-details" id="chartDetailPanel">
+            <h4 id="detailTitle">Hover or click a sector</h4>
+            <p id="detailDesc">Select a category on the chart to inspect typical emissions research and statistics.</p>
+          </div>
+        </div>
+
+        <!-- Contributor Details List -->
+        <div class="contributors-info-list">
+          <!-- Item 1 -->
+          <div class="glass-card contributor-item-card" data-category="transport">
+            <div class="contributor-header">
+              <span class="icon-wrap bg-cyan"><i class="fa-solid fa-car-side"></i></span>
+              <div>
+                <h4>Transportation (Avg. ~30%)</h4>
+                <p>Burning fossil fuels for passenger vehicles, aviation, and transport logistics.</p>
+              </div>
+            </div>
+            <div class="contributor-data-grid">
+              <div class="factor-badge">Petrol Car: <strong>0.17 kg</strong> CO₂/km</div>
+              <div class="factor-badge">SUV: <strong>0.25 kg</strong> CO₂/km</div>
+              <div class="factor-badge">EV: <strong>0.04 kg</strong> CO₂/km</div>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="glass-card contributor-item-card" data-category="diet">
+            <div class="contributor-header">
+              <span class="icon-wrap bg-rose"><i class="fa-solid fa-utensils"></i></span>
+              <div>
+                <h4>Diet & Food (Avg. ~25%)</h4>
+                <p>Livestock agriculture, transport, deforestation for grazing, and food waste.</p>
+              </div>
+            </div>
+            <div class="contributor-data-grid">
+              <div class="factor-badge">Beef: <strong>27.0 kg</strong> CO₂/kg</div>
+              <div class="factor-badge">Cheese: <strong>13.5 kg</strong> CO₂/kg</div>
+              <div class="factor-badge">Vegetables: <strong>0.5 kg</strong> CO₂/kg</div>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="glass-card contributor-item-card" data-category="energy">
+            <div class="contributor-header">
+              <span class="icon-wrap bg-yellow"><i class="fa-solid fa-bolt"></i></span>
+              <div>
+                <h4>Home Energy (Avg. ~35%)</h4>
+                <p>Heating, cooling, lighting, and running home appliances on standard grid mixes.</p>
+              </div>
+            </div>
+            <div class="contributor-data-grid">
+              <div class="factor-badge">Coal Grid: <strong>0.40 kg</strong> CO₂/kWh</div>
+              <div class="factor-badge">Gas Heating: <strong>0.20 kg</strong> CO₂/m³</div>
+              <div class="factor-badge">Renewables: <strong>0.02 kg</strong> CO₂/kWh</div>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="glass-card contributor-item-card" data-category="goods">
+            <div class="contributor-header">
+              <span class="icon-wrap bg-purple"><i class="fa-solid fa-bag-shopping"></i></span>
+              <div>
+                <h4>Goods & Materials (Avg. ~10%)</h4>
+                <p>Manufacturing carbon, shipping, fast fashion, and single-use packaging.</p>
+              </div>
+            </div>
+            <div class="contributor-data-grid">
+              <div class="factor-badge">Plastic Bottle: <strong>0.1 kg</strong> CO₂</div>
+              <div class="factor-badge">New Jeans: <strong>16.2 kg</strong> CO₂</div>
+              <div class="factor-badge">Laptop: <strong>300+ kg</strong> CO₂</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Estimator Section -->
+  <section id="calculator" class="section">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>Quick Carbon Estimator</h2>
+        <p class="section-subtitle">A simple, privacy-focused tool to estimate your daily carbon output. No data is stored.</p>
+      </div>
+
+      <div class="calculator-grid">
+        <!-- Interactive Form -->
+        <div class="glass-card calc-form-card">
+          <form id="quickCalcForm">
+            <!-- Step 1: Diet -->
+            <div class="calc-group">
+              <label class="calc-label"><span class="step-num">1</span> What is your primary diet?</label>
+              <div class="diet-select-grid">
+                <label class="radio-card">
+                  <input type="radio" name="calc-diet" value="vegan">
+                  <div class="radio-card-body">
+                    <i class="fa-solid fa-leaf"></i>
+                    <span>Vegan</span>
+                  </div>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="calc-diet" value="vegetarian">
+                  <div class="radio-card-body">
+                    <i class="fa-solid fa-egg"></i>
+                    <span>Vegetarian</span>
+                  </div>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="calc-diet" value="flexitarian" checked>
+                  <div class="radio-card-body">
+                    <i class="fa-solid fa-fish"></i>
+                    <span>Flexitarian</span>
+                  </div>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="calc-diet" value="meat-heavy">
+                  <div class="radio-card-body">
+                    <i class="fa-solid fa-drumstick-bite"></i>
+                    <span>Meat-Heavy</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <!-- Step 2: Commute -->
+            <div class="calc-group">
+              <label class="calc-label"><span class="step-num">2</span> Weekly Travel Distance (km)</label>
+              <div class="calc-range-wrapper">
+                <div class="range-header">
+                  <span>Car Commute</span>
+                  <span class="range-value"><span id="val-calc-car">40</span> km</span>
+                </div>
+                <input type="range" id="calc-car" min="0" max="400" value="40" class="range-slider">
+              </div>
+              
+              <div class="calc-range-wrapper" style="margin-top: 1rem;">
+                <div class="range-header">
+                  <span>Public Transport</span>
+                  <span class="range-value"><span id="val-calc-transit">50</span> km</span>
+                </div>
+                <input type="range" id="calc-transit" min="0" max="400" value="50" class="range-slider">
+              </div>
+            </div>
+
+            <!-- Step 3: Energy -->
+            <div class="calc-group">
+              <label class="calc-label"><span class="step-num">3</span> Home Energy Source</label>
+              <div class="select-wrapper">
+                <select id="calc-energy" class="calc-select">
+                  <option value="coal-gas">Fossil-fuel heavy Grid</option>
+                  <option value="grid-average" selected>Standard Country Grid Average</option>
+                  <option value="renewable">100% Green / Clean Electricity</option>
+                </select>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <!-- Calculator Results -->
+        <div class="glass-card calc-result-card text-center">
+          <h3>Your Estimated Footprint</h3>
+          <div class="result-display">
+            <span class="result-number text-gradient" id="calcResultVal">0.0</span>
+            <span class="result-unit">kg CO₂e / Day</span>
+          </div>
+          
+          <div class="comparison-bar-container">
+            <div class="comparison-bar-label">
+              <span>Your Daily Emission</span>
+              <span id="targetCompareLabel">0% of Global Sustainable Target</span>
+            </div>
+            <div class="comparison-track">
+              <div class="comparison-fill" id="calcComparisonFill"></div>
+              <div class="target-marker" title="Sustainable Target Limit (5.5 kg/day)"></div>
+            </div>
+            <p class="target-hint">Scientific target is under <strong>5.5 kg / day</strong> to limit global warming to 1.5°C.</p>
+          </div>
+
+          <div class="results-visual-equivalents">
+            <h4>Daily Eco-Equivalent</h4>
+            <div class="equiv-grid">
+              <div class="equiv-box">
+                <i class="fa-solid fa-mobile-screen-button text-gradient"></i>
+                <strong id="equivPhones">0</strong>
+                <span>Phone charges</span>
+              </div>
+              <div class="equiv-box">
+                <i class="fa-solid fa-tree text-gradient"></i>
+                <strong id="equivTrees">0.00</strong>
+                <span>Tree-days of absorption</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Easy Ways to Reduce Section -->
+  <section id="actions" class="section bg-alt">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>Simple Everyday Actions</h2>
+        <p class="section-subtitle">Reducing your footprint doesn't require drastic changes. Check actions below to see your collective impact.</p>
+      </div>
+
+      <div class="actions-layout">
+        <!-- Interactive Actions Checklist -->
+        <div class="actions-checklist-panel">
+          <h3>Select actions you want to commit to:</h3>
+          <div class="actions-list" id="actionsListContainer">
+            <!-- Action Item 1 -->
+            <label class="action-check-card">
+              <input type="checkbox" class="action-cb" data-savings="5.0" data-label="plant-based">
+              <span class="action-cb-visual"></span>
+              <div class="action-details">
+                <div class="action-main">
+                  <h4>Swap 1 Meal for Plant-Based</h4>
+                  <span class="action-badge">-5.0 kg CO₂e</span>
+                </div>
+                <p>Livestock (especially beef) generates massive methane. Eating vegan/vegetarian for a single meal cuts emissions significantly.</p>
+              </div>
+            </label>
+
+            <!-- Action Item 2 -->
+            <label class="action-check-card">
+              <input type="checkbox" class="action-cb" data-savings="3.2" data-label="transit">
+              <span class="action-cb-visual"></span>
+              <div class="action-details">
+                <div class="action-main">
+                  <h4>Commute Car-free (approx 20 km)</h4>
+                  <span class="action-badge">-3.2 kg CO₂e</span>
+                </div>
+                <p>Take the bus, subway, walk, or cycle to work. Single-passenger petrol travel is one of the highest per-capita carbon sources.</p>
+              </div>
+            </label>
+
+            <!-- Action Item 3 -->
+            <label class="action-check-card">
+              <input type="checkbox" class="action-cb" data-savings="0.8" data-label="laundry">
+              <span class="action-cb-visual"></span>
+              <div class="action-details">
+                <div class="action-main">
+                  <h4>Wash Laundry on Cold Cycle</h4>
+                  <span class="action-badge">-0.8 kg CO₂e</span>
+                </div>
+                <p>Around 75% to 90% of a washing machine's energy goes solely to heating the water. Cold cycles save electricity and maintain clothes.</p>
+              </div>
+            </label>
+
+            <!-- Action Item 4 -->
+            <label class="action-check-card">
+              <input type="checkbox" class="action-cb" data-savings="1.5" data-label="standby">
+              <span class="action-cb-visual"></span>
+              <div class="action-details">
+                <div class="action-main">
+                  <h4>Unplug Standby Devices & LEDs</h4>
+                  <span class="action-badge">-1.5 kg CO₂e</span>
+                </div>
+                <p>"Phantom loads" from standby electronics consume power continuously. Unplugging them or switching to LEDs cuts base load.</p>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Dynamic Impact visualization -->
+        <div class="glass-card action-impact-panel text-center">
+          <h3>Your Potential Impact</h3>
+          <p class="panel-desc">By adopting these simple habits, you can save:</p>
+          
+          <div class="impact-total">
+            <span class="impact-number text-gradient" id="totalSavingsVal">0.0</span>
+            <span class="impact-unit">kg CO₂e saved per day</span>
+          </div>
+
+          <div class="impact-yearly-widget">
+            <span class="label">Annual Savings Estimate:</span>
+            <strong id="yearlySavingsVal">0 kg CO₂e</strong>
+            <span class="sub-desc">Equivalent to planting <strong class="text-gradient" id="annualTreesVal">0</strong> mature trees!</span>
+          </div>
+
+          <div class="chart-wrapper action-chart-wrap">
+            <canvas id="savingsImpactChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container text-center">
+      <div class="footer-logo">
+        <i class="fa-solid fa-leaf text-gradient"></i>
+        <span>Carbon<span class="weight-light">Edu</span></span>
+      </div>
+      <p class="footer-text">Created for climate awareness & educational purposes. Let's make sustainable choices simple.</p>
+      <p class="footer-meta">© 2026 CarbonEdu Project. All data compiled from standard carbon accounting databases (IPCC, EPA).</p>
+    </div>
+  </footer>
+
+  <!-- App Logic script -->
+  <script src="app.js"></script>
+</body>
+</html>
