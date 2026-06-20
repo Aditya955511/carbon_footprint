@@ -1,25 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Know Your Carbon Footprint. Reduce Your Impact.</title>
-  <meta name="description" content="Every choice we make affects the planet. Learn where carbon emissions come from and discover practical ways to reduce them.">
-  
+  <meta name="description"
+    content="Every choice we make affects the planet. Learn where carbon emissions come from and discover practical ways to reduce them.">
+
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
   <!-- FontAwesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  
+
   <!-- Chart.js CDN -->
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-  
+
   <!-- Custom Styles -->
   <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
   <!-- Header / Navigation -->
   <header class="navbar">
@@ -53,7 +58,8 @@
       <div class="hero-text">
         <span class="badge"><i class="fa-solid fa-earth-americas"></i> Know Your Impact</span>
         <h1 class="text-gradient">Know Your Carbon Footprint. Reduce Your Impact.</h1>
-        <p>Every choice we make affects the planet. Learn where carbon emissions come from and discover practical ways to reduce them.</p>
+        <p>Every choice we make affects the planet. Learn where carbon emissions come from and discover practical ways
+          to reduce them.</p>
         <div class="hero-actions">
           <a href="#calculator" class="btn btn-primary">Calculate Footprint <i class="fa-solid fa-calculator"></i></a>
           <a href="#simulations" class="btn btn-secondary">Try Simulator <i class="fa-solid fa-sliders"></i></a>
@@ -61,18 +67,26 @@
       </div>
       <div class="hero-visual">
         <div class="glass-card hero-tracker-card">
-          <h3 style="font-size: 1.3rem; margin-bottom: 0.3rem; text-align: center;"><i class="fa-solid fa-triangle-exclamation" style="color: var(--color-earth);"></i> The Climate Problem</h3>
-          <p style="font-size: 0.85rem; color: var(--color-text-muted); text-align: center; margin-bottom: 1.2rem;">Excess greenhouse gases are trapping heat, accelerating critical global shifts.</p>
-          
-          <div style="display: flex; justify-content: space-between; width: 100%; margin-bottom: 1rem; border-bottom: 1px solid rgba(255,255,255,0.06); padding-bottom: 0.8rem; text-align: center;">
+          <h3 style="font-size: 1.3rem; margin-bottom: 0.3rem; text-align: center;"><i
+              class="fa-solid fa-triangle-exclamation" style="color: var(--color-earth);"></i> The Climate Problem</h3>
+          <p style="font-size: 0.85rem; color: var(--color-text-muted); text-align: center; margin-bottom: 1.2rem;">
+            Excess greenhouse gases are trapping heat, accelerating critical global shifts.</p>
+
+          <div
+            style="display: flex; justify-content: space-between; width: 100%; margin-bottom: 1rem; border-bottom: 1px solid rgba(255,255,255,0.06); padding-bottom: 0.8rem; text-align: center;">
             <div style="text-align: left; flex: 1;">
-              <span style="font-size: 0.7rem; text-transform: uppercase; color: var(--color-text-muted); display: block; margin-bottom: 0.2rem;">Atmospheric CO₂</span>
-              <h4 style="font-size: 1.4rem; font-weight: 800; color: #ff8a80;">424 <span style="font-size: 0.85rem; font-weight: 500;">ppm</span></h4>
+              <span
+                style="font-size: 0.7rem; text-transform: uppercase; color: var(--color-text-muted); display: block; margin-bottom: 0.2rem;">Atmospheric
+                CO₂</span>
+              <h4 style="font-size: 1.4rem; font-weight: 800; color: #ff8a80;">424 <span
+                  style="font-size: 0.85rem; font-weight: 500;">ppm</span></h4>
               <span style="font-size: 0.65rem; color: #8ea897;">(Pre-industrial: 280)</span>
             </div>
             <div style="width: 1px; background: rgba(255,255,255,0.08); margin: 0 0.5rem;"></div>
             <div style="text-align: right; flex: 1;">
-              <span style="font-size: 0.7rem; text-transform: uppercase; color: var(--color-text-muted); display: block; margin-bottom: 0.2rem;">Global Warming</span>
+              <span
+                style="font-size: 0.7rem; text-transform: uppercase; color: var(--color-text-muted); display: block; margin-bottom: 0.2rem;">Global
+                Warming</span>
               <h4 style="font-size: 1.4rem; font-weight: 800; color: #ff8a80;">+1.2°C</h4>
               <span style="font-size: 0.65rem; color: #8ea897;">(Limit threshold: 1.5°C)</span>
             </div>
@@ -95,7 +109,8 @@
             </div>
           </div>
           <div class="tracker-label" style="margin-top: 0.6rem;">Your Calculated Contribution</div>
-          <p class="tracker-desc">This represents your estimated daily footprint. Try modifying the calculator below to lower your impact toward the <strong>5.5 kg</strong> global target.</p>
+          <p class="tracker-desc">This represents your estimated daily footprint. Try modifying the calculator below to
+            lower your impact toward the <strong>5.5 kg</strong> global target.</p>
         </div>
       </div>
     </div>
@@ -107,9 +122,10 @@
       <div class="glass-card concept-card">
         <div class="section-header text-center">
           <h2>What is a Carbon Footprint?</h2>
-          <p class="section-subtitle">A carbon footprint is the total amount of greenhouse gases (mainly CO₂) released into the atmosphere due to human activities.</p>
+          <p class="section-subtitle">A carbon footprint is the total amount of greenhouse gases (mainly CO₂) released
+            into the atmosphere due to human activities.</p>
         </div>
-        
+
         <div class="examples-grid">
           <!-- Card 1 -->
           <div class="example-card">
@@ -157,7 +173,8 @@
     <div class="container">
       <div class="section-header text-center">
         <h2>Top Contributors to Carbon Footprint</h2>
-        <p class="section-subtitle">These five major economic activities make up the majority of global greenhouse gas emissions.</p>
+        <p class="section-subtitle">These five major economic activities make up the majority of global greenhouse gas
+          emissions.</p>
       </div>
 
       <div class="contributors-layout">
@@ -220,11 +237,15 @@
           <!-- Energy Panel -->
           <div class="contributor-panel active" id="panel-energy">
             <div class="panel-image-wrap">
-              <img src="https://images.openai.com/static-rsc-4/AyxcZYxu6Gni0I6hR1_QWzfOeJ-H4XaxlqRLthVMThcT8U2ZUEfA8lb2bFKOScNTSaMybDYzv45Dj64_r0_I5CDhWiUfeZsW2PNaji2Lixb2hB48jzX2b64mMemjZmmBiALDMNMWaHfBkN-tKh2NDeI5nVThau9qnB2Vx_50nJiG6YI5ZLola77IUsgzr1MN?purpose=fullsize" alt="Energy Production Industry">
+              <img
+                src="https://images.openai.com/static-rsc-4/AyxcZYxu6Gni0I6hR1_QWzfOeJ-H4XaxlqRLthVMThcT8U2ZUEfA8lb2bFKOScNTSaMybDYzv45Dj64_r0_I5CDhWiUfeZsW2PNaji2Lixb2hB48jzX2b64mMemjZmmBiALDMNMWaHfBkN-tKh2NDeI5nVThau9qnB2Vx_50nJiG6YI5ZLola77IUsgzr1MN?purpose=fullsize"
+                alt="Energy Production Industry">
             </div>
             <div class="panel-content">
               <h3>Energy Production (~34%)</h3>
-              <p>Electricity and heat production are the largest single sources of emissions globally. Burning fossil fuels like coal, natural gas, and oil for power releases billions of tons of CO₂ into the atmosphere each year.</p>
+              <p>Electricity and heat production are the largest single sources of emissions globally. Burning fossil
+                fuels like coal, natural gas, and oil for power releases billions of tons of CO₂ into the atmosphere
+                each year.</p>
               <div class="panel-highlights">
                 <div class="highlight-box">
                   <i class="fa-solid fa-fire"></i>
@@ -248,11 +269,15 @@
           <!-- Industry Panel -->
           <div class="contributor-panel" id="panel-industry">
             <div class="panel-image-wrap">
-              <img src="https://images.openai.com/static-rsc-4/Uk-i06O1sxgvqeQSLnONkKqsmhvNcypnnTYHyG2re5MkgzpX6QzK-arC2hUyQqZUbYqPw22dYa-VCRb72goKdIoE5ERm9sytijsR_CfyPx6DKOcQGUZiCdPts3Ckse9uQOZmfSUMyOrM6JyCLPz23naSu_IkP7NoVadVWOKFPEplTl6yIZuGAGq-ueBk75uD?purpose=fullsize" alt="Heavy Industry Factory">
+              <img
+                src="https://images.openai.com/static-rsc-4/Uk-i06O1sxgvqeQSLnONkKqsmhvNcypnnTYHyG2re5MkgzpX6QzK-arC2hUyQqZUbYqPw22dYa-VCRb72goKdIoE5ERm9sytijsR_CfyPx6DKOcQGUZiCdPts3Ckse9uQOZmfSUMyOrM6JyCLPz23naSu_IkP7NoVadVWOKFPEplTl6yIZuGAGq-ueBk75uD?purpose=fullsize"
+                alt="Heavy Industry Factory">
             </div>
             <div class="panel-content">
               <h3>Industrial Operations (~24%)</h3>
-              <p>Manufacturing raw materials is exceptionally energy-intensive. Creating products like concrete, steel, plastics, and chemicals releases greenhouse gases during both the production chemical reaction and the combustion of fuels to create intense heat.</p>
+              <p>Manufacturing raw materials is exceptionally energy-intensive. Creating products like concrete, steel,
+                plastics, and chemicals releases greenhouse gases during both the production chemical reaction and the
+                combustion of fuels to create intense heat.</p>
               <div class="panel-highlights">
                 <div class="highlight-box">
                   <i class="fa-solid fa-cubes"></i>
@@ -276,11 +301,15 @@
           <!-- Agriculture Panel -->
           <div class="contributor-panel" id="panel-agriculture">
             <div class="panel-image-wrap">
-              <img src="https://images.openai.com/static-rsc-4/pXStHutsJIR7B9QreX64kpb27SE105B7yq4Qqg5feNCoS8JaOnQFU_6fYLTrBnErMXW5wKkd5bArk0CqYxGJ-Wjjc1-cgxgA0ozQaMqk9zvIXLbvpDJaarCmmp1eA08Ga__4OLYTMYjGdmcxvGyaM5H21rv0Wwoo9mDA7pcM2UIB07_T5wjvmImYFPMJKzOC?purpose=fullsize" alt="Livestock Farming Agriculture">
+              <img
+                src="https://images.openai.com/static-rsc-4/pXStHutsJIR7B9QreX64kpb27SE105B7yq4Qqg5feNCoS8JaOnQFU_6fYLTrBnErMXW5wKkd5bArk0CqYxGJ-Wjjc1-cgxgA0ozQaMqk9zvIXLbvpDJaarCmmp1eA08Ga__4OLYTMYjGdmcxvGyaM5H21rv0Wwoo9mDA7pcM2UIB07_T5wjvmImYFPMJKzOC?purpose=fullsize"
+                alt="Livestock Farming Agriculture">
             </div>
             <div class="panel-content">
               <h3>Agriculture & Food (~18%)</h3>
-              <p>Our global food system is heavily reliant on resource-intensive operations. Raising animals for meat (especially ruminants like cows) releases methane gas. Soil fertilizing releases nitrous oxides, and international food transport requires fossil fuels.</p>
+              <p>Our global food system is heavily reliant on resource-intensive operations. Raising animals for meat
+                (especially ruminants like cows) releases methane gas. Soil fertilizing releases nitrous oxides, and
+                international food transport requires fossil fuels.</p>
               <div class="panel-highlights">
                 <div class="highlight-box">
                   <i class="fa-solid fa-cow"></i>
@@ -304,11 +333,15 @@
           <!-- Transportation Panel -->
           <div class="contributor-panel" id="panel-transport">
             <div class="panel-image-wrap">
-              <img src="https://images.openai.com/static-rsc-4/JN67Tt5XZTunlkakCQkyHft0FM3dGAmhp3l9Hkc-Sg9GjJqUgbKkYnEcVgRn9NxjfEFtG3vzh_7CcCKxHy8tyb8eOvNogfoKjATmwZpR8PIACeAGbu3XFndCmr7voM9v0qnadUNeCpIdkX3Swtxk5DO_HK1ct9uajEQyxvUl8Wgw27IiE5o89XHvLc52bU88?purpose=fullsize" alt="Highway Transportation and Planes">
+              <img
+                src="https://images.openai.com/static-rsc-4/JN67Tt5XZTunlkakCQkyHft0FM3dGAmhp3l9Hkc-Sg9GjJqUgbKkYnEcVgRn9NxjfEFtG3vzh_7CcCKxHy8tyb8eOvNogfoKjATmwZpR8PIACeAGbu3XFndCmr7voM9v0qnadUNeCpIdkX3Swtxk5DO_HK1ct9uajEQyxvUl8Wgw27IiE5o89XHvLc52bU88?purpose=fullsize"
+                alt="Highway Transportation and Planes">
             </div>
             <div class="panel-content">
               <h3>Transportation (~16%)</h3>
-              <p>Moving people and cargo around the globe burns enormous volumes of fossil fuels. While road transport (cars and cargo trucks) makes up the vast majority, commercial aviation and maritime shipping produce massive concentrated emissions.</p>
+              <p>Moving people and cargo around the globe burns enormous volumes of fossil fuels. While road transport
+                (cars and cargo trucks) makes up the vast majority, commercial aviation and maritime shipping produce
+                massive concentrated emissions.</p>
               <div class="panel-highlights">
                 <div class="highlight-box">
                   <i class="fa-solid fa-car"></i>
@@ -332,11 +365,15 @@
           <!-- Buildings Panel -->
           <div class="contributor-panel" id="panel-buildings">
             <div class="panel-image-wrap">
-              <img src="https://images.openai.com/static-rsc-4/-pZsfjdgcQMqj77GzZ70UszbQTwpFVk28RN-Qemy1jFNhbDtAZCVVyXDFj0PDwBb4vvIBaEWEsw4u9qzRoWMLSq3j-lMFVEiQGgmRI7v532W7nFzSZbk90HlUoIUvdIyTQhBWN758XqqdZMcUwZhgzawj3Wr2z34X6edYaAnnffPCEiMvikeg0qJtrS9D8K2?purpose=fullsize" alt="Modern Buildings Heating and Lights">
+              <img
+                src="https://images.openai.com/static-rsc-4/-pZsfjdgcQMqj77GzZ70UszbQTwpFVk28RN-Qemy1jFNhbDtAZCVVyXDFj0PDwBb4vvIBaEWEsw4u9qzRoWMLSq3j-lMFVEiQGgmRI7v532W7nFzSZbk90HlUoIUvdIyTQhBWN758XqqdZMcUwZhgzawj3Wr2z34X6edYaAnnffPCEiMvikeg0qJtrS9D8K2?purpose=fullsize"
+                alt="Modern Buildings Heating and Lights">
             </div>
             <div class="panel-content">
               <h3>Buildings & Utilities (~6%)</h3>
-              <p>Residential and commercial buildings consume significant energy directly. Operating heating furnaces, running air conditioning units, and keeping lights on contribute to local power grid emissions, as well as gas burning in building boilers.</p>
+              <p>Residential and commercial buildings consume significant energy directly. Operating heating furnaces,
+                running air conditioning units, and keeping lights on contribute to local power grid emissions, as well
+                as gas burning in building boilers.</p>
               <div class="panel-highlights">
                 <div class="highlight-box">
                   <i class="fa-solid fa-temperature-arrow-up"></i>
@@ -366,14 +403,16 @@
     <div class="container">
       <div class="section-header text-center">
         <h2>Carbon Footprint of Everyday Activities</h2>
-        <p class="section-subtitle">How do individual daily choices stack up in carbon impact? Compare them interactively below.</p>
+        <p class="section-subtitle">How do individual daily choices stack up in carbon impact? Compare them
+          interactively below.</p>
       </div>
 
       <div class="activities-grid">
         <!-- Table Representation -->
         <div class="glass-card comparison-table-card">
           <h3>Approximate CO₂ Impact Index</h3>
-          <p class="section-subtitle" style="text-align: left; font-size: 0.9rem; margin-top: 0.2rem;">Standard benchmarks for passenger commute, meals, and long-range travel.</p>
+          <p class="section-subtitle" style="text-align: left; font-size: 0.9rem; margin-top: 0.2rem;">Standard
+            benchmarks for passenger commute, meals, and long-range travel.</p>
           <table class="carbon-table">
             <thead>
               <tr>
@@ -391,7 +430,7 @@
                 <td><span class="impact-label impact-very-low">Very Low</span></td>
               </tr>
               <tr>
-                <td>Beef meal</td>
+                <td>Non-veg meal</td>
                 <td><span class="impact-label impact-high">High</span></td>
               </tr>
               <tr>
@@ -413,27 +452,28 @@
         <!-- Interactive Balance Scale Widget -->
         <div class="glass-card scale-card">
           <h3>Interactive Carbon Balance Scale</h3>
-          <p class="section-subtitle" style="text-align: center; font-size: 0.9rem; margin-top: 0.2rem;">Select and compare the weight of different choices to see the scale balance tip.</p>
-          
+          <p class="section-subtitle" style="text-align: center; font-size: 0.9rem; margin-top: 0.2rem;">Select and
+            compare the weight of different choices to see the scale balance tip.</p>
+
           <div class="scale-selectors">
             <div class="scale-select-group">
               <label for="scaleLeftSelect">Left Activity</label>
               <select id="scaleLeftSelect" class="scale-select">
                 <option value="car_1km" selected>1 km by car (170g)</option>
                 <option value="bike_1km">1 km by bicycle (5g)</option>
-                <option value="beef_meal">Beef meal (7500g)</option>
+                <option value="non_veg_meal">Non-veg meal (7500g)</option>
                 <option value="veg_meal">Vegetable meal (300g)</option>
                 <option value="air_travel">Air travel - 500km (110000g)</option>
                 <option value="train_travel">Train travel - 500km (20000g)</option>
               </select>
             </div>
-            
+
             <div class="scale-select-group">
               <label for="scaleRightSelect">Right Activity</label>
               <select id="scaleRightSelect" class="scale-select">
                 <option value="car_1km">1 km by car (170g)</option>
                 <option value="bike_1km" selected>1 km by bicycle (5g)</option>
-                <option value="beef_meal">Beef meal (7500g)</option>
+                <option value="non_veg_meal">Non-veg meal (7500g)</option>
                 <option value="veg_meal">Vegetable meal (300g)</option>
                 <option value="air_travel">Air travel - 500km (110000g)</option>
                 <option value="train_travel">Train travel - 500km (20000g)</option>
@@ -467,14 +507,17 @@
     <div class="container">
       <div class="section-header text-center">
         <h2>What Can We Do?</h2>
-        <p class="section-subtitle">Real emissions reduction starts with small, daily habit adjustments. Explore the solutions below.</p>
+        <p class="section-subtitle">Real emissions reduction starts with small, daily habit adjustments. Explore the
+          solutions below.</p>
       </div>
 
       <div class="reduction-categories">
         <!-- 1. Transportation -->
         <div class="glass-card reduction-card">
           <div class="reduction-img-wrap">
-            <img src="https://images.openai.com/static-rsc-4/e6CmKRjEVIC4WdMynh63-IYlHdbYxU-lE_T-vor5oJfXmLz_nQUTJtSPqtwrSXSllrk642vUdsuCdIsDHtOe_mybPP1Knzoh2v9824E-sLlVdWEzkoouVaJ0yqYh48mN3oQ1zXj6U4EmGPj4mXEguFOk8Hbs1nGjKjL8OmczMxNXoDQabMFZU3cZaIFvQ2gQ?purpose=fullsize" alt="Cycling Transportation">
+            <img
+              src="https://images.openai.com/static-rsc-4/e6CmKRjEVIC4WdMynh63-IYlHdbYxU-lE_T-vor5oJfXmLz_nQUTJtSPqtwrSXSllrk642vUdsuCdIsDHtOe_mybPP1Knzoh2v9824E-sLlVdWEzkoouVaJ0yqYh48mN3oQ1zXj6U4EmGPj4mXEguFOk8Hbs1nGjKjL8OmczMxNXoDQabMFZU3cZaIFvQ2gQ?purpose=fullsize"
+              alt="Cycling Transportation">
           </div>
           <div class="reduction-body">
             <h3><i class="fa-solid fa-bicycle"></i> Transportation</h3>
@@ -490,7 +533,9 @@
         <!-- 2. Energy -->
         <div class="glass-card reduction-card">
           <div class="reduction-img-wrap">
-            <img src="https://images.openai.com/static-rsc-4/G9jefWUEfphcxq2b2HQ6_BBtrz7DQlf4-NnPdk0-i_VVai8rsBNBH39s2kF9R1xT--0N0J2Af9vRhK8hll02D0r_xmlYL2Pa22nS30KWX7kG8WzY98dli7prZIKqASnQCLfgJ8hdTOZtQtgu_Wp8do5Zlal5e0BaXY38QfAV5ogU5Q_rzJhCEMrvR-9AWV9i?purpose=fullsize" alt="Solar Panels Clean Energy">
+            <img
+              src="https://images.openai.com/static-rsc-4/G9jefWUEfphcxq2b2HQ6_BBtrz7DQlf4-NnPdk0-i_VVai8rsBNBH39s2kF9R1xT--0N0J2Af9vRhK8hll02D0r_xmlYL2Pa22nS30KWX7kG8WzY98dli7prZIKqASnQCLfgJ8hdTOZtQtgu_Wp8do5Zlal5e0BaXY38QfAV5ogU5Q_rzJhCEMrvR-9AWV9i?purpose=fullsize"
+              alt="Solar Panels Clean Energy">
           </div>
           <div class="reduction-body">
             <h3><i class="fa-solid fa-bolt"></i> Energy</h3>
@@ -506,7 +551,9 @@
         <!-- 3. Food -->
         <div class="glass-card reduction-card">
           <div class="reduction-img-wrap">
-            <img src="https://images.openai.com/static-rsc-4/yt4GkofgUYBVzOnhtLcSIhp7BdKyF5LMSjHQNV3fI7S5uRSCCvY11_T0D6oFpad5YHzOFnbAYpZK8nbtBfouBvZR_xyNCalOthpiCTTSohbP4axEbRskL4nfYKgRBN-2GggirsuUq8YV5ocIEs2i3HLmwTbhPKDSatj7IMT2IF3M_SQ6rNOQwdKQaxt5oaxq?purpose=fullsize" alt="Plant Based Meals Food">
+            <img
+              src="https://images.openai.com/static-rsc-4/yt4GkofgUYBVzOnhtLcSIhp7BdKyF5LMSjHQNV3fI7S5uRSCCvY11_T0D6oFpad5YHzOFnbAYpZK8nbtBfouBvZR_xyNCalOthpiCTTSohbP4axEbRskL4nfYKgRBN-2GggirsuUq8YV5ocIEs2i3HLmwTbhPKDSatj7IMT2IF3M_SQ6rNOQwdKQaxt5oaxq?purpose=fullsize"
+              alt="Plant Based Meals Food">
           </div>
           <div class="reduction-body">
             <h3><i class="fa-solid fa-apple-whole"></i> Diet & Food</h3>
@@ -522,7 +569,9 @@
         <!-- 4. Shopping -->
         <div class="glass-card reduction-card">
           <div class="reduction-img-wrap">
-            <img src="https://images.openai.com/static-rsc-4/fFMetIptnSDrIupyzAFljn_64LnN0DkvhhifCXO_qLRPtlvd8a6ACLvGTQqENDRKbSx2yWwoFkOCqcYf31cy09P_WnTmppdvRaqUSvS3auvbk9jIxzjI3DjG-_8r7ZGnmDcnoSBw1ivr_mmXWCS2xpeEE7M-mFCtA2uq53j8EtYsn_nK12-vVruVIWHtAu3_?purpose=fullsize" alt="Eco Conscious Shopping">
+            <img
+              src="https://images.openai.com/static-rsc-4/fFMetIptnSDrIupyzAFljn_64LnN0DkvhhifCXO_qLRPtlvd8a6ACLvGTQqENDRKbSx2yWwoFkOCqcYf31cy09P_WnTmppdvRaqUSvS3auvbk9jIxzjI3DjG-_8r7ZGnmDcnoSBw1ivr_mmXWCS2xpeEE7M-mFCtA2uq53j8EtYsn_nK12-vVruVIWHtAu3_?purpose=fullsize"
+              alt="Eco Conscious Shopping">
           </div>
           <div class="reduction-body">
             <h3><i class="fa-solid fa-bag-shopping"></i> Shopping</h3>
@@ -543,14 +592,15 @@
     <div class="container">
       <div class="section-header text-center">
         <h2>Carbon Footprint Calculator</h2>
-        <p class="section-subtitle">Input your estimated weekly habits to calculate your personalized annual footprint and create an action plan.</p>
+        <p class="section-subtitle">Input your estimated weekly habits to calculate your personalized annual footprint
+          and create an action plan.</p>
       </div>
 
       <div class="calculator-layout">
         <!-- Sliders & Form -->
         <div class="glass-card">
           <form id="footprintForm" class="calc-steps">
-            
+
             <!-- Travel Sector -->
             <div>
               <h3 class="calc-section-title"><i class="fa-solid fa-car-side"></i> Weekly Commute</h3>
@@ -562,7 +612,7 @@
                   </div>
                   <input type="range" id="inputCarKm" min="0" max="400" value="60" class="premium-slider">
                 </div>
-                
+
                 <div class="slider-container">
                   <div class="slider-header">
                     <span>Driving an Electric Car (EV)</span>
@@ -594,7 +644,8 @@
                 </div>
 
                 <div class="slider-container">
-                  <label for="inputEnergySource" style="font-size: 0.9rem; color: var(--color-text-muted);">Home Energy Mix</label>
+                  <label for="inputEnergySource" style="font-size: 0.9rem; color: var(--color-text-muted);">Home Energy
+                    Mix</label>
                   <select id="inputEnergySource" class="scale-select" style="margin-top: 0.3rem;">
                     <option value="coal" selected>Coal-heavy Power Grid (High Impact)</option>
                     <option value="average">National Average Grid Mix</option>
@@ -615,7 +666,7 @@
                     <span>Vegan</span>
                   </div>
                 </label>
-                
+
                 <label class="diet-card">
                   <input type="radio" name="dietType" value="vegetarian">
                   <div class="diet-card-face">
@@ -700,7 +751,8 @@
           <div class="action-plan-wrapper">
             <div class="plan-header">
               <h3><i class="fa-solid fa-circle-nodes"></i> Custom Reduction Action Plan</h3>
-              <button class="btn btn-secondary" onclick="document.getElementById('actionPlanContainer').style.display='none'">Hide Plan</button>
+              <button class="btn btn-secondary"
+                onclick="document.getElementById('actionPlanContainer').style.display='none'">Hide Plan</button>
             </div>
             <div class="plan-cards-grid" id="planTipsGrid">
               <!-- Tips will be inserted dynamically by JS -->
@@ -717,7 +769,8 @@
     <div class="container">
       <div class="section-header text-center">
         <h2>Interactive Data & Simulations</h2>
-        <p class="section-subtitle">Examine the statistical analytics behind worldwide emissions, and run simulations to visualize global threshold impacts.</p>
+        <p class="section-subtitle">Examine the statistical analytics behind worldwide emissions, and run simulations to
+          visualize global threshold impacts.</p>
       </div>
 
       <div class="visualizations-grid">
@@ -737,8 +790,10 @@
         <div class="glass-card simulator-card">
           <div>
             <h3>Carbon Reduction Simulator</h3>
-            <p class="section-subtitle" style="text-align: left; font-size: 0.9rem; margin-top: 0.2rem; margin-bottom: 1.5rem;">Adjust these sliders to simulate how massive global initiatives might curb projections toward the 1.5°C threshold.</p>
-            
+            <p class="section-subtitle"
+              style="text-align: left; font-size: 0.9rem; margin-top: 0.2rem; margin-bottom: 1.5rem;">Adjust these
+              sliders to simulate how massive global initiatives might curb projections toward the 1.5°C threshold.</p>
+
             <div class="simulator-controls">
               <!-- Public Transit Slider -->
               <div class="slider-container">
@@ -783,7 +838,8 @@
             </div>
             <div class="sim-outcome-details">
               <h4 id="simOutcomeTitle">Threatening Scenario</h4>
-              <p id="simOutcomeDesc">Global temperature increases exceed the Paris Agreement goal. Melting ice sheets, extreme drought, and massive seal-level rises will disrupt millions of communities.</p>
+              <p id="simOutcomeDesc">Global temperature increases exceed the Paris Agreement goal. Melting ice sheets,
+                extreme drought, and massive seal-level rises will disrupt millions of communities.</p>
             </div>
           </div>
         </div>
@@ -796,7 +852,8 @@
     <div class="container">
       <div class="section-header text-center">
         <h2>Take the Pledge</h2>
-        <p class="section-subtitle">Commit to actionable changes today and see how our collective efforts add up to a real difference in the community.</p>
+        <p class="section-subtitle">Commit to actionable changes today and see how our collective efforts add up to a
+          real difference in the community.</p>
       </div>
 
       <div class="pledges-grid">
@@ -842,8 +899,9 @@
         <!-- Community Saved Indicator -->
         <div class="glass-card community-panel">
           <h3>Community Saved Counter</h3>
-          <p class="section-subtitle" style="font-size: 0.9rem; margin-top: 0.2rem;">Total weight of CO₂ saved by students and community members choosing pledges.</p>
-          
+          <p class="section-subtitle" style="font-size: 0.9rem; margin-top: 0.2rem;">Total weight of CO₂ saved by
+            students and community members choosing pledges.</p>
+
           <div class="counter-wrapper">
             <span class="counter-label">Pledged Greenhouse Savings</span>
             <div class="digital-ticker" id="tickerContainer">
@@ -852,7 +910,8 @@
             <span class="ticker-unit">Kilograms of CO₂e / Year</span>
           </div>
 
-          <p>Commit to pledges on the left to see the community ticker increment dynamically in real-time. Together, our small decisions stack up to massive results.</p>
+          <p>Commit to pledges on the left to see the community ticker increment dynamically in real-time. Together, our
+            small decisions stack up to massive results.</p>
         </div>
       </div>
     </div>
@@ -863,7 +922,8 @@
     <div class="container">
       <div class="section-header text-center">
         <h2>Environmental Achievements</h2>
-        <p class="section-subtitle">Earn badges as you explore the concepts, calculate your habits, pledge actions, and simulate sustainable futures.</p>
+        <p class="section-subtitle">Earn badges as you explore the concepts, calculate your habits, pledge actions, and
+          simulate sustainable futures.</p>
       </div>
 
       <div class="challenges-grid">
@@ -909,12 +969,15 @@
         <i class="fa-solid fa-leaf text-gradient"></i>
         <span>Carbon<span class="weight-light">Edu</span></span>
       </div>
-      <p class="footer-text">Created for climate awareness & educational purposes. Let's make sustainable choices simple.</p>
-      <p class="footer-meta">© 2026 CarbonEdu Project. Compiled from standard carbon accounting metrics (IPCC Assessment Reports, EPA Emissions Data).</p>
+      <p class="footer-text">Created for climate awareness & educational purposes. Let's make sustainable choices
+        simple.</p>
+      <p class="footer-meta">© 2026 CarbonEdu Project. Compiled from standard carbon accounting metrics (IPCC Assessment
+        Reports, EPA Emissions Data).</p>
     </div>
   </footer>
 
   <!-- App Logic script -->
   <script src="app.js"></script>
 </body>
+
 </html>

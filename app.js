@@ -12,7 +12,7 @@ let baseCommunitySavings = 245840; // Base count
 const ACTIVITY_WEIGHTS = {
   car_1km: 170,
   bike_1km: 5,
-  beef_meal: 7500,
+  non_veg_meal: 7500,
   veg_meal: 300,
   air_travel: 110000,    // 500 km short-haul flight equivalent
   train_travel: 20000    // 500 km regional train equivalent
@@ -22,7 +22,7 @@ const ACTIVITY_WEIGHTS = {
 const ACTIVITY_LABELS = {
   car_1km: "1 km by car",
   bike_1km: "1 km by bicycle",
-  beef_meal: "Beef meal",
+  non_veg_meal: "Non-veg meal",
   veg_meal: "Vegetable meal",
   air_travel: "Air travel (500km)",
   train_travel: "Train travel (500km)"
